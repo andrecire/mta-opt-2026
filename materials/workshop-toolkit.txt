@@ -1,0 +1,29 @@
+YOUR REAL-LIFE CHEAT CODES
+AI & the Superpower of Optimization
+Andre A. Cire · andre.cire@rotman.utoronto.ca
+
+1. UNDERSTANDING COMPLEXITY
+Count the choices. Ask which real-world rules are missing and what “best” means.
+
+2. TAMING THE MONSTER
+Tell AI your situation and goal. Ask it to interview you one question at a time.
+Approve a blueprint with decisions, objective, constraints, and assumptions.
+
+3. MATHEMATICAL OPTIMIZATION
+Translate the blueprint into variables, an objective, and rules. Use a solver
+to find the best feasible decision. Check the result before acting.
+
+4. THE BUSINESS CHALLENGE
+List plausible scenarios. Compare expected outcomes and set a loss limit.
+Stress-test your choice and explain what would make you change it.
+
+AI INTERVIEW STARTER
+“Act as my optimization advisor. Ask one question at a time to clarify my
+choices, goal, constraints, and assumptions. Summarize the blueprint and wait
+for my approval. Then solve it, verify each rule, and explain the trade-offs.”
+
+TRY IT WITH THE PORTFOLIO CASE
+Download portfolio-case.csv and portfolio-starter.py from the exercise slide.
+Keep them together. Run with SciPy and compare loss limits of 8% and 5%.
+    python portfolio-starter.py --max-loss 8
+    python portfolio-starter.py --max-loss 5

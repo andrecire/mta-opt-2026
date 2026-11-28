@@ -1,0 +1,25 @@
+asset,tech_sector,liquid,starting_weight_pct,scenario,probability_pct,return_pct
+AI & Tech ETF,1,0,20,AI Boom,25,50
+AI & Tech ETF,1,0,20,Steady Growth,40,20
+AI & Tech ETF,1,0,20,Inflation Spike,15,-12
+AI & Tech ETF,1,0,20,Recession,20,-28
+Canadian Dividend ETF,0,0,15,AI Boom,25,16
+Canadian Dividend ETF,0,0,15,Steady Growth,40,10
+Canadian Dividend ETF,0,0,15,Inflation Spike,15,-6
+Canadian Dividend ETF,0,0,15,Recession,20,-13
+Global Equity ETF,0,0,10,AI Boom,25,25
+Global Equity ETF,0,0,10,Steady Growth,40,13
+Global Equity ETF,0,0,10,Inflation Spike,15,-9
+Global Equity ETF,0,0,10,Recession,20,-18
+Real Assets ETF,0,0,10,AI Boom,25,15
+Real Assets ETF,0,0,10,Steady Growth,40,8
+Real Assets ETF,0,0,10,Inflation Spike,15,17
+Real Assets ETF,0,0,10,Recession,20,-16
+Short-Term Bonds,0,1,35,AI Boom,25,5
+Short-Term Bonds,0,1,35,Steady Growth,40,5
+Short-Term Bonds,0,1,35,Inflation Spike,15,-4
+Short-Term Bonds,0,1,35,Recession,20,9
+Cash & T-Bills,0,1,10,AI Boom,25,3.5
+Cash & T-Bills,0,1,10,Steady Growth,40,3.5
+Cash & T-Bills,0,1,10,Inflation Spike,15,3.5
+Cash & T-Bills,0,1,10,Recession,20,3.5
